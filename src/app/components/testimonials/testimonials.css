@@ -1,0 +1,42 @@
+.testimonials {
+  padding: 80px 0;
+  background: linear-gradient(180deg, #2c5364, #203a43);
+  color: var(--color-text-inverse);
+}
+
+.testimonials h2 {
+  text-align: center;
+  margin: 0 0 1rem;
+}
+
+.testimonial.card {
+  max-width: 720px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(2, 6, 23, 0.18);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 420ms ease, transform 420ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.testimonials.in-view .testimonial.card {
+  opacity: 1;
+  transform: none;
+}
+
+.quote {
+  font-size: 1.15rem;
+  margin: 0 0 0.75rem;
+}
+
+.meta {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 700px) {
+  .testimonial.card {
+    padding: 20px;
+  }
+}

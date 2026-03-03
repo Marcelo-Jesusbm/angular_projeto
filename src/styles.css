@@ -1,0 +1,40 @@
+/* You can add global styles to this file, and also import other style files */
+
+:root{
+  --color-bg: #0f1724;
+  --color-surface: #0f1724;
+  --color-primary: #0b5fff;
+  --color-accent: #06b6d4;
+  --color-cta: #ff416c;
+  --color-cta-2: #ff4b2b;
+  --color-text: #0f1724;
+  --color-text-inverse: #f8fafc;
+  --color-muted: #6b7280;
+  --radius: 12px;
+  --gap: 1.25rem;
+  --max-width: 1100px;
+  --type-h1: 2.5rem;
+  --type-h2: 1.5rem;
+  --type-body: 1rem;
+  --elevation-1: 0 8px 20px rgba(2,6,23,0.35);
+}
+
+/* Accessible focus-visible */
+:focus{ outline: none; }
+:focus-visible{ outline: 3px solid color-mix(in srgb, var(--color-primary) 80%, black); outline-offset: 3px; }
+
+/* Reduce motion support */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* Utility container */
+.container{
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Small helpers used by components */
+.row{ display:flex; gap:var(--gap); align-items:center; }
+.center{ display:flex; align-items:center; justify-content:center; }

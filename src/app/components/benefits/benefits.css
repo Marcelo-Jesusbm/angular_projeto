@@ -1,0 +1,68 @@
+.benefits {
+  padding: 80px 0;
+  background: #f7fafc;
+  color: var(--color-text);
+}
+
+.benefits h2 {
+  text-align: center;
+  margin: 0 0 1rem;
+  font-size: var(--type-h2);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+  align-items: start;
+}
+
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 20px rgba(2, 6, 23, 0.06);
+  transform: translateY(10px);
+  opacity: 0;
+  transition:
+    transform 420ms cubic-bezier(.2, .8, .2, 1),
+    opacity 420ms ease;
+}
+
+.card .icon {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.card h3 {
+  margin: 0 0 .5rem;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* stagger when parent gets .in-view */
+.benefits.in-view .card {
+  opacity: 1;
+  transform: none;
+}
+
+.benefits.in-view .card:nth-child(1) {
+  transition-delay: 0ms;
+}
+
+.benefits.in-view .card:nth-child(2) {
+  transition-delay: 80ms;
+}
+
+.benefits.in-view .card:nth-child(3) {
+  transition-delay: 160ms;
+}
+
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}

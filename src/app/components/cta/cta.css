@@ -1,0 +1,60 @@
+.cta {
+  padding: 80px 0;
+  background: linear-gradient(135deg, var(--color-cta), var(--color-cta-2));
+  color: var(--color-text-inverse);
+}
+
+.cta-inner {
+  text-align: center;
+  animation: popIn 360ms cubic-bezier(.2,.9,.2,1) both;
+}
+
+.cta h2 {
+  margin: 0 0 .5rem;
+  font-size: var(--type-h2);
+}
+
+.muted {
+  color: rgba(255,255,255,0.9);
+  margin: 0 0 1rem;
+}
+
+.cta-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn-primary {
+  padding: 12px 26px;
+  border-radius: 12px;
+  background: transparent;
+  border: none;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+.btn-ghost {
+  padding: 11px 22px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(.98) translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .cta-actions {
+    flex-direction: column;
+  }
+}
